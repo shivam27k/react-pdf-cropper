@@ -190,7 +190,13 @@ PRs and issues are very welcome!
 
 Made by Shivam Kumar >\_<
 
-[GitHub](https://github.com/shivam27k) | [LikedIn](https://linkedin.com/shivam-27k)
+[GitHub](https://github.com/shivam27k) | [LinkedIn](https://linkedin.com/shivam-27k)
+
+### 💼 Hire me
+
+I'm Shivam Kumar, a full-stack engineer working in Node.js, NestJS, React, TypeScript and AWS. I build web apps, APIs and backends for startups, and I'm open to contract work and full-time remote roles.
+
+Email: shivam@shivamcodes.com | GitHub: https://github.com/shivam27k
 
 ## 📑 License
 
