@@ -190,7 +190,7 @@ PRs and issues are very welcome!
 
 Made by Shivam Kumar >\_<
 
-[GitHub](https://github.com/shivam27k) | [LinkedIn](https://linkedin.com/shivam-27k)
+[GitHub](https://github.com/shivam27k) | [LinkedIn](https://www.linkedin.com/in/shivam-27k)
 
 ### 💼 Hire me
 
